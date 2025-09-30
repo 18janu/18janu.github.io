@@ -1,0 +1,49 @@
+---
+title: "About Me"
+---
+
+## Jahnavi Gummadi
+
+Ambitious Data Analytics Engineering professional with a passion for learning emerging technologies. Detail-oriented and collaborative, with expertise in turning user needs into scalable solutions through AI, machine learning, and data analytics.
+
+---
+
+## Education
+
+*Masters Degree in Data Analytics Engineering*  
+George Mason University (Aug 2025)
+
+*Bachelor's Degree in Computer Science Engineering*  
+V R Siddhartha Engineering College (2021-2025)  
+CGPA: 8.27/10.00
+
+
+---
+
+## Technical Skills
+
+*Programming & Databases*  
+Python, SQL
+
+*Cloud & Platforms*  
+Google Cloud Platform (Associate Cloud Engineer), Salesforce
+
+*AI/ML Specializations*  
+Deep Learning, Convolutional Neural Networks (CNN), IoT Systems
+
+*Cybersecurity*  
+Ethical Hacking, Network Security, Linux Essentials
+
+---
+
+## Certifications
+
+- *AI For Everyone - Deep Learning* - Coursera
+- *Associate Cloud Engineer* - Google Cloud Platform
+- *Introduction to Cyber Security* - Cisco Networking Academy
+- *Ethical Hacking* - NPTEL
+- *R Software* - NPTEL
+- *NDG Linux Essentials* - Cisco Networking Academy
+- *Cybersecurity Essentials* - Cisco Networking Academy
+- *CCNA Cyber Ops Associate* - Cisco Networking Academy
+- *CCNAv7: Introduction to Networks* - Cisco Networking Academy

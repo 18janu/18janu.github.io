@@ -1,0 +1,32 @@
+---
+title: "Contact"
+---
+
+## Get In Touch
+
+I'm actively seeking opportunities to contribute to meaningful projects and leverage my skills in data analytics, AI, and emerging technologies.
+
+### Contact Information
+
+-   *Email*: jahnavigummadi25\@gmail.com
+-   *Phone*: +1 (227) 271-1952
+-   *Location*: Fairfax, Virginia (George Mason University)
+
+### Professional Profiles
+
+-   GitHub: (https://github.com/18janu)
+-   LinkedIn: [Jahnavi Gummadi](https://www.linkedin.com/in/jahnavi-g-162414255/)
+
+------------------------------------------------------------------------
+
+## Availability
+
+-   *Status*: Currently pursuing Masters in Data Analytics Engineering
+-   *Open to*: Internships, Research Opportunities, Collaborative Projects
+-   *Interests*: AI/ML, Data Analytics, IoT Systems, Cloud Computing
+
+------------------------------------------------------------------------
+
+## About This Website
+
+This professional portfolio website was built using *Quarto* and published on *GitHub Pages*, showcasing my academic journey, projects, and professional experience in data analytics and engineering.

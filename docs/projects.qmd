@@ -1,0 +1,32 @@
+---
+title: "Projects"
+---
+
+## My Projects
+
+### Classification of Cervical Cancer using Deep Learning
+
+*Deep Learning \| Computer Vision \| Python \| CNN*\
+February 2024 - May 2024
+
+-   Developed a deep learning classification model for early detection and categorization of cervical cancer from pap smear images
+-   Implemented Convolutional Neural Networks (CNN) to extract hierarchical features from single-cell Pap smear images
+-   Trained model on high-resolution cell images labeled with corresponding cytological categories
+-   Enabled healthcare providers to effectively assess pap smear images for precancerous or cancerous cell detection
+
+Technologies: Python, Deep Learning, CNN, Computer Vision, Medical Imaging
+
+------------------------------------------------------------------------
+
+### Livestock Monitoring and Tracking using IoT
+
+*Internet of Things \| Real-time Systems*\
+October 2023 - December 2023
+
+-   Developed a comprehensive IoT system for real-time livestock monitoring and tracking
+-   Implemented continuous vital signs monitoring: heart rate, body temperature, and pulse for early illness detection
+-   Integrated GPS-based tracking to monitor livestock movement and location in real-time
+-   Enabled better livestock management, reduced losses, and improved overall farm productivity
+-   Designed system specifically for farmers and ranchers to enhance animal welfare and operational efficiency
+
+Technologies: IoT Sensors, GPS Tracking, Real-time Monitoring, Data Analytics

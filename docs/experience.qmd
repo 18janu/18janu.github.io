@@ -1,0 +1,37 @@
+---
+title: "Experience"
+---
+
+## Internships
+
+### Salesforce Developer Virtual Internship - Smart Internz
+
+November 2023 - January 2024
+
+-   Completed virtual internship focused on Salesforce development
+-   Gained practical experience with Salesforce platform and development tools
+-   Developed skills in creating scalable business solutions
+
+------------------------------------------------------------------------
+
+## Volunteer Experience
+
+### National Service Scheme (NSS) Volunteer
+
+2023-2024
+
+-   Completed *240 hours* of community service across various social initiatives
+-   Volunteered in *blood donation camps* and *Swachh Bharat Campaigns*
+-   Participated in *cancer awareness rallies* and assisted with *eye check-up camps*
+-   Developed *leadership, teamwork, and event management skills* through community outreach
+-   Demonstrated commitment to social responsibility and community development
+
+------------------------------------------------------------------------
+
+## Technical Proficiencies
+
+*Artificial Intelligence & Machine Learning* - Deep Learning implementations - Convolutional Neural Networks (CNN) - Medical image classification - AI model development
+
+*Internet of Things (IoT)* - Real-time monitoring systems - Sensor data integration - GPS tracking solutions - IoT system architecture
+
+*Cloud & Platforms* - Google Cloud Platform - Salesforce Development - Linux environments - Network security fundamentals

@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Deep Learning | Computer Vision | Python | CNN\nFebruary 2024 - May 2024\n\nDeveloped a deep learning classification model for early detection and categorization of cervical cancer from pap smear images\nImplemented Convolutional Neural Networks (CNN) to extract hierarchical features from single-cell Pap smear images\nTrained model on high-resolution cell images labeled with corresponding cytological categories\nEnabled healthcare providers to effectively assess pap smear images for precancerous or cancerous cell detection\n\nTechnologies: Python, Deep Learning, CNN, Computer Vision, Medical Imaging\n\n\n\n\nInternet of Things | Real-time Systems\nOctober 2023 - December 2023\n\nDeveloped a comprehensive IoT system for real-time livestock monitoring and tracking\nImplemented continuous vital signs monitoring: heart rate, body temperature, and pulse for early illness detection\nIntegrated GPS-based tracking to monitor livestock movement and location in real-time\nEnabled better livestock management, reduced losses, and improved overall farm productivity\nDesigned system specifically for farmers and ranchers to enhance animal welfare and operational efficiency\n\nTechnologies: IoT Sensors, GPS Tracking, Real-time Monitoring, Data Analytics"
+  },
+  {
+    "objectID": "projects.html#my-projects",
+    "href": "projects.html#my-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Deep Learning | Computer Vision | Python | CNN\nFebruary 2024 - May 2024\n\nDeveloped a deep learning classification model for early detection and categorization of cervical cancer from pap smear images\nImplemented Convolutional Neural Networks (CNN) to extract hierarchical features from single-cell Pap smear images\nTrained model on high-resolution cell images labeled with corresponding cytological categories\nEnabled healthcare providers to effectively assess pap smear images for precancerous or cancerous cell detection\n\nTechnologies: Python, Deep Learning, CNN, Computer Vision, Medical Imaging\n\n\n\n\nInternet of Things | Real-time Systems\nOctober 2023 - December 2023\n\nDeveloped a comprehensive IoT system for real-time livestock monitoring and tracking\nImplemented continuous vital signs monitoring: heart rate, body temperature, and pulse for early illness detection\nIntegrated GPS-based tracking to monitor livestock movement and location in real-time\nEnabled better livestock management, reduced losses, and improved overall farm productivity\nDesigned system specifically for farmers and ranchers to enhance animal welfare and operational efficiency\n\nTechnologies: IoT Sensors, GPS Tracking, Real-time Monitoring, Data Analytics"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Ambitious Data Analytics Engineering professional with a passion for learning emerging technologies. Detail-oriented and collaborative, with expertise in turning user needs into scalable solutions through AI, machine learning, and data analytics."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jahnavi - Portifolio",
+    "section": "",
+    "text": "Data Analytics Engineering Graduate Student at George Mason University with a passion for emerging technologies and turning user needs into scalable solutions.\nDetail-oriented and collaborative professional seeking opportunities to leverage skills in AI, ML, and data analytics for meaningful projects.\n\n\n\n🎓 Masters Degree in Data Analytics Engineering (2025)\n🎓 Bachelors Degree in Computer Science (CGPA: 8.27/10.00)\n💼 Experience: Salesforce Developer Virtual Internship\n📊 Skills: Python, SQL, Deep Learning, IoT, Cloud Technologies\n\nExplore my portfolio to learn more about my projects and experience!\n\n\n\n\n\nCervical Cancer Classification - Deep Learning with CNN\nLivestock Monitoring System - IoT-based tracking solution\n\nView My Projects →"
+  },
+  {
+    "objectID": "about.html#hello-im-jahnavi-gummadi",
+    "href": "about.html#hello-im-jahnavi-gummadi",
+    "title": "Jahnavi - Portifolio",
+    "section": "",
+    "text": "Data Analytics Engineering Graduate Student at George Mason University with a passion for emerging technologies and turning user needs into scalable solutions.\nDetail-oriented and collaborative professional seeking opportunities to leverage skills in AI, ML, and data analytics for meaningful projects.\n\n\n\n🎓 Masters Degree in Data Analytics Engineering (2025)\n🎓 Bachelors Degree in Computer Science (CGPA: 8.27/10.00\n💼 Experience: AICTE Google AI-ML Internship, Salesforce Developer Internship\n📊 Skills: Python, SQL, Deep Learning, IoT, Cloud Technologies\n\nExplore my portfolio to learn more about my projects and experience!\n\n\n\n\n\nCervical Cancer Classification - Deep Learning with CNN\nLivestock Monitoring System - IoT-based tracking solution\n\nView My Projects →"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I’m actively seeking opportunities to contribute to meaningful projects and leverage my skills in data analytics, AI, and emerging technologies.\n\n\n\nEmail: jahnavigummadi25@gmail.com\nPhone: +1 (227) 271-1952\nLocation: Fairfax, Virginia (George Mason University)\n\n\n\n\n\nGitHub: (https://github.com/18janu)\nLinkedIn: Jahnavi Gummadi"
+  },
+  {
+    "objectID": "contact.html#get-in-touch",
+    "href": "contact.html#get-in-touch",
+    "title": "Contact",
+    "section": "",
+    "text": "I’m actively seeking opportunities to contribute to meaningful projects and leverage my skills in data analytics, AI, and emerging technologies.\n\n\n\nEmail: jahnavigummadi25@gmail.com\nPhone: +1 (227) 271-1952\nLocation: Fairfax, Virginia (George Mason University)\n\n\n\n\n\nGitHub: (https://github.com/18janu)\nLinkedIn: Jahnavi Gummadi"
+  },
+  {
+    "objectID": "contact.html#availability",
+    "href": "contact.html#availability",
+    "title": "Contact",
+    "section": "Availability",
+    "text": "Availability\n\nStatus: Currently pursuing Masters in Data Analytics Engineering\nOpen to: Internships, Research Opportunities, Collaborative Projects\nInterests: AI/ML, Data Analytics, IoT Systems, Cloud Computing"
+  },
+  {
+    "objectID": "contact.html#about-this-website",
+    "href": "contact.html#about-this-website",
+    "title": "Contact",
+    "section": "About This Website",
+    "text": "About This Website\nThis professional portfolio website was built using Quarto and published on GitHub Pages, showcasing my academic journey, projects, and professional experience in data analytics and engineering."
+  },
+  {
+    "objectID": "index.html#hello-im-jahnavi-gummadi",
+    "href": "index.html#hello-im-jahnavi-gummadi",
+    "title": "Jahnavi - Portifolio",
+    "section": "",
+    "text": "Data Analytics Engineering Graduate Student at George Mason University with a passion for emerging technologies and turning user needs into scalable solutions.\nDetail-oriented and collaborative professional seeking opportunities to leverage skills in AI, ML, and data analytics for meaningful projects.\n\n\n\n🎓 Masters Degree in Data Analytics Engineering (2025)\n🎓 Bachelors Degree in Computer Science (CGPA: 8.27/10.00)\n💼 Experience: Salesforce Developer Virtual Internship\n📊 Skills: Python, SQL, Deep Learning, IoT, Cloud Technologies\n\nExplore my portfolio to learn more about my projects and experience!\n\n\n\n\n\nCervical Cancer Classification - Deep Learning with CNN\nLivestock Monitoring System - IoT-based tracking solution\n\nView My Projects →"
+  },
+  {
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "Experience",
+    "section": "",
+    "text": "November 2023 - January 2024\n\nCompleted virtual internship focused on Salesforce development\nGained practical experience with Salesforce platform and development tools\nDeveloped skills in creating scalable business solutions"
+  },
+  {
+    "objectID": "experience.html#internships",
+    "href": "experience.html#internships",
+    "title": "Experience",
+    "section": "",
+    "text": "November 2023 - January 2024\n\nCompleted virtual internship focused on Salesforce development\nGained practical experience with Salesforce platform and development tools\nDeveloped skills in creating scalable business solutions"
+  },
+  {
+    "objectID": "experience.html#volunteer-experience",
+    "href": "experience.html#volunteer-experience",
+    "title": "Experience",
+    "section": "Volunteer Experience",
+    "text": "Volunteer Experience\n\nNational Service Scheme (NSS) Volunteer\n2023-2024\n\nCompleted 240 hours of community service across various social initiatives\nVolunteered in blood donation camps and Swachh Bharat Campaigns\nParticipated in cancer awareness rallies and assisted with eye check-up camps\nDeveloped leadership, teamwork, and event management skills through community outreach\nDemonstrated commitment to social responsibility and community development"
+  },
+  {
+    "objectID": "experience.html#technical-proficiencies",
+    "href": "experience.html#technical-proficiencies",
+    "title": "Experience",
+    "section": "Technical Proficiencies",
+    "text": "Technical Proficiencies\nArtificial Intelligence & Machine Learning - Deep Learning implementations - Convolutional Neural Networks (CNN) - Medical image classification - AI model development\nInternet of Things (IoT) - Real-time monitoring systems - Sensor data integration - GPS tracking solutions - IoT system architecture\nCloud & Platforms - Google Cloud Platform - Salesforce Development - Linux environments - Network security fundamentals"
+  },
+  {
+    "objectID": "about.html#jahnavi-gummadi",
+    "href": "about.html#jahnavi-gummadi",
+    "title": "About Me",
+    "section": "",
+    "text": "Ambitious Data Analytics Engineering professional with a passion for learning emerging technologies. Detail-oriented and collaborative, with expertise in turning user needs into scalable solutions through AI, machine learning, and data analytics."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\nMasters Degree in Data Analytics Engineering\nGeorge Mason University (Aug 2025)\nBachelor’s Degree in Computer Science Engineering\nV R Siddhartha Engineering College (2021-2025)\nCGPA: 8.27/10.00"
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About Me",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nProgramming & Databases\nPython, SQL\nCloud & Platforms\nGoogle Cloud Platform (Associate Cloud Engineer), Salesforce\nAI/ML Specializations\nDeep Learning, Convolutional Neural Networks (CNN), IoT Systems\nCybersecurity\nEthical Hacking, Network Security, Linux Essentials"
+  },
+  {
+    "objectID": "about.html#certifications",
+    "href": "about.html#certifications",
+    "title": "About Me",
+    "section": "Certifications",
+    "text": "Certifications\n\nAI For Everyone - Deep Learning - Coursera\nAssociate Cloud Engineer - Google Cloud Platform\nIntroduction to Cyber Security - Cisco Networking Academy\nEthical Hacking - NPTEL\nR Software - NPTEL\nNDG Linux Essentials - Cisco Networking Academy\nCybersecurity Essentials - Cisco Networking Academy\nCCNA Cyber Ops Associate - Cisco Networking Academy\nCCNAv7: Introduction to Networks - Cisco Networking Academy"
+  }
+]

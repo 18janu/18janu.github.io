@@ -1,0 +1,23 @@
+## Hello! I'm Jahnavi Gummadi
+
+*Data Analytics Engineering Graduate Student* at George Mason University with a passion for emerging technologies and turning user needs into scalable solutions.
+
+Detail-oriented and collaborative professional seeking opportunities to leverage skills in AI, ML, and data analytics for meaningful projects.
+
+### Quick Overview
+
+-   🎓 *Masters Degree* in Data Analytics Engineering (2025)
+-   🎓 *Bachelors Degree* in Computer Science (CGPA: 8.27/10.00)
+-   💼 *Experience*: Salesforce Developer Virtual Internship
+-   📊 *Skills*: Python, SQL, Deep Learning, IoT, Cloud Technologies
+
+*Explore my portfolio to learn more about my projects and experience!*
+
+------------------------------------------------------------------------
+
+### Featured Projects
+
+-   *Cervical Cancer Classification* - Deep Learning with CNN
+-   *Livestock Monitoring System* - IoT-based tracking solution
+
+[View My Projects →](projects.html)
